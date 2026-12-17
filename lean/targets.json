@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011347-C6E7-FourCycleMulticolourRamseyRatioTendsToOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b631d906c3d65f701dc0a55276994adb03c769c77b7213fe298bc0c0a0f85b03",
+      "source": {
+        "revision": "f116ddb7922f17b5b1049126a51c6a4878647b03",
+        "path": "README.md",
+        "sha256": "41f39be55c1075eaa8a9f7dc4e1192d53839163c1bb1e5c6228fa7bd755e546e",
+        "authors": [
+          "Felix Lazebnik",
+          "Dhruv Mubayi"
+        ],
+        "locator": "Author copy dated 11 June 2005, section 1, PDF page 2, equations (1) and (2) with the bipartite parameter set to one.",
+        "prior_credit": "Lazebnik and Mubayi record the all-colour asymptotic bounds and attribute the underlying lower bound to Maria Axenovich, Zoltán Füredi and Dhruv Mubayi. Chung and Graham established the quadratic upper bound and a matching leading term along a prime-power subsequence. Li and Lih explicitly record the asymptotic formula in their 2009 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "Show that the four-cycle Ramsey number is asymptotic to the square of the number of colours.\n$$\\lim_{k\\to\\infty}\\frac{R_k(C_4)}{k^2}=1.$$",
+          "title": "Sharp quadratic asymptotic for the multicolour Ramsey number of the four-cycle",
+          "value": "The limit fixes the leading coefficient for all sufficiently large palette sizes. A formal proof must connect the colouring threshold with both asymptotic inequalities."
+        },
+        "zh": {
+          "statement": "证明四圈的 Ramsey 数渐近等于颜色数的平方。\n$$\\lim_{k\\to\\infty}\\frac{R_k(C_4)}{k^2}=1.$$",
+          "title": "四圈多色 Ramsey 数的精确二次渐近式",
+          "value": "该极限确定颜色数充分大时的首项系数。形式证明须把边染色的 Ramsey 阈值与两个方向的渐近界联系起来。"
+        }
+      }
+    }
+  }
 }
